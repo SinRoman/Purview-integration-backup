@@ -1,0 +1,120 @@
+table DataQualityRuleColumnExecution
+	lineageTag: c31dede4-7f12-4665-b0db-f723e611436a
+	sourceLineageTag: [dbo].[DataQualityRuleColumnExecution]
+
+	column JobExecutionId
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 517dfc56-8259-4981-b321-6abc86e5333b
+		sourceLineageTag: JobExecutionId
+		summarizeBy: none
+		sourceColumn: JobExecutionId
+
+		annotation SummarizationSetBy = Automatic
+
+	column RuleId
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 32cbca6d-76c5-4863-8f7e-97a8a16dfb54
+		sourceLineageTag: RuleId
+		summarizeBy: none
+		sourceColumn: RuleId
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataAssetId
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 6e5218c2-ccd1-4f8d-9cc3-0b23fc5b9832
+		sourceLineageTag: DataAssetId
+		summarizeBy: none
+		sourceColumn: DataAssetId
+
+		annotation SummarizationSetBy = Automatic
+
+	column ColumnId
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 6643b61d-99b5-4599-8ffd-9fce246e2009
+		sourceLineageTag: ColumnId
+		summarizeBy: none
+		sourceColumn: ColumnId
+
+		annotation SummarizationSetBy = Automatic
+
+	column ColumnResultScore
+		dataType: double
+		sourceProviderType: decimal(18, 10)
+		lineageTag: 4ae8c830-18dd-42c4-a9c0-876b6b5aa987
+		sourceLineageTag: ColumnResultScore
+		summarizeBy: sum
+		sourceColumn: ColumnResultScore
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RowPassCount
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: fb3f873d-0b6f-4f5b-aaae-eff63722596c
+		sourceLineageTag: RowPassCount
+		summarizeBy: sum
+		sourceColumn: RowPassCount
+
+		annotation SummarizationSetBy = Automatic
+
+	column RowFailCount
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 8e4ac2b4-bfca-45b0-b9b1-4420a9b4a4be
+		sourceLineageTag: RowFailCount
+		summarizeBy: sum
+		sourceColumn: RowFailCount
+
+		annotation SummarizationSetBy = Automatic
+
+	column RowMiscastCount
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 7dd0b8b9-2eeb-4929-9b8b-7077fd49333c
+		sourceLineageTag: RowMiscastCount
+		summarizeBy: sum
+		sourceColumn: RowMiscastCount
+
+		annotation SummarizationSetBy = Automatic
+
+	column RowEmptyCount
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 081e91dc-ecb0-4a05-800d-4478bf8a261c
+		sourceLineageTag: RowEmptyCount
+		summarizeBy: sum
+		sourceColumn: RowEmptyCount
+
+		annotation SummarizationSetBy = Automatic
+
+	column RowIgnoredCount
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: fab6145d-4247-4861-9a9b-8b6995a1b11d
+		sourceLineageTag: RowIgnoredCount
+		summarizeBy: sum
+		sourceColumn: RowIgnoredCount
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DataQualityRuleColumnExecution = entity
+		mode: directLake
+		source
+			entityName: DataQualityRuleColumnExecution
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+	annotation PBI_ResultType = Table
+

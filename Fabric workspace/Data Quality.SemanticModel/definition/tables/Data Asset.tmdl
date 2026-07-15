@@ -1,0 +1,238 @@
+table 'Data Asset'
+	lineageTag: 5ea786ae-e10f-4078-92ae-1a267dabbd9f
+	sourceLineageTag: [dbo].[DataAsset]
+
+	column 'Data Asset Id'
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: ee628b49-c12d-49ba-9148-4f6e983777dc
+		sourceLineageTag: DataAssetId
+		summarizeBy: none
+		sourceColumn: DataAssetId
+
+		changedProperty = IsHidden
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataMapDataAssetId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: d950b51e-7fcc-421b-972c-6787e329ff0a
+		sourceLineageTag: DataMapDataAssetId
+		summarizeBy: none
+		sourceColumn: DataMapDataAssetId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataAssetTypeId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: 9d3907a2-7bf7-4f81-b9dc-263e596df6f0
+		sourceLineageTag: DataAssetTypeId
+		summarizeBy: none
+		sourceColumn: DataAssetTypeId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Asset Display Name'
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 3a185f4c-a33d-4b58-902a-b961375646f6
+		sourceLineageTag: AssetDisplayName
+		isDefaultLabel
+		summarizeBy: none
+		sourceColumn: AssetDisplayName
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column AssetDescription
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: 02fd1b04-6a47-44a9-b020-4e891ec0945b
+		sourceLineageTag: AssetDescription
+		summarizeBy: none
+		sourceColumn: AssetDescription
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fully Qualified Name'
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 2ee35e62-ecfa-4678-9804-ca9c6255bb2a
+		sourceLineageTag: FullyQualifiedName
+		summarizeBy: none
+		sourceColumn: FullyQualifiedName
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Scan Source'
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 1500ef5c-5049-4dfa-a6d9-5f8669ee747b
+		sourceLineageTag: ScanSource
+		summarizeBy: none
+		sourceColumn: ScanSource
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Is Certified'
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 3d38e10b-611c-4421-9ed5-9e913e5413d8
+		sourceLineageTag: IsCertified
+		summarizeBy: none
+		sourceColumn: IsCertified
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataAssetLastUpdatedDatetime
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		sourceProviderType: datetime2
+		lineageTag: 9546c6e1-0c1a-4374-8a7c-008d83daab38
+		sourceLineageTag: DataAssetLastUpdatedDatetime
+		summarizeBy: none
+		sourceColumn: DataAssetLastUpdatedDatetime
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataAssetLastUpdatedByUserId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: 5903669b-ecfd-4fd6-bb8d-c690775a2a53
+		sourceLineageTag: DataAssetLastUpdatedByUserId
+		summarizeBy: none
+		sourceColumn: DataAssetLastUpdatedByUserId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: 423b2d91-f435-4864-8d74-2eb50b53c2c4
+		sourceLineageTag: AccountId
+		summarizeBy: none
+		sourceColumn: AccountId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedDatetime
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		sourceProviderType: datetime2
+		lineageTag: b1956530-6ea2-42a1-afef-37ca7f982847
+		sourceLineageTag: CreatedDatetime
+		summarizeBy: none
+		sourceColumn: CreatedDatetime
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedByUserId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: 88186314-053f-41dd-8825-3c232d11d09e
+		sourceLineageTag: CreatedByUserId
+		summarizeBy: none
+		sourceColumn: CreatedByUserId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModifiedDateTime
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		sourceProviderType: datetime2
+		lineageTag: 761dcd62-5279-40de-8648-ffa842115063
+		sourceLineageTag: ModifiedDateTime
+		summarizeBy: none
+		sourceColumn: ModifiedDateTime
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModifiedByUserId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: 92d57886-bc1d-4696-9f4e-5fbd452fa330
+		sourceLineageTag: ModifiedByUserId
+		summarizeBy: none
+		sourceColumn: ModifiedByUserId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column EventProcessingTime
+		dataType: int64
+		isHidden
+		formatString: 0
+		sourceProviderType: bigint
+		lineageTag: 38c6cb54-868e-462c-bbe1-320d3272fa33
+		sourceLineageTag: EventProcessingTime
+		summarizeBy: none
+		sourceColumn: EventProcessingTime
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Operation Type'
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: d8093188-87c2-4cac-98ae-9e71805fe48d
+		sourceLineageTag: OperationType
+		summarizeBy: none
+		sourceColumn: OperationType
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Data Asset' = entity
+		mode: directLake
+		source
+			entityName: DataAsset
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

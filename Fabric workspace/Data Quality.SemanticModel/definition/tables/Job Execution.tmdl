@@ -1,0 +1,113 @@
+table 'Job Execution'
+	lineageTag: 38ac3b8f-4c8f-4541-b07f-59196add197e
+	sourceLineageTag: [dbo].[DataQualityJobExecution]
+
+	column 'Job Execution Id'
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 1db556f6-808a-4e03-9a05-d5ab3f4eb864
+		sourceLineageTag: JobExecutionId
+		isDefaultLabel
+		summarizeBy: none
+		sourceColumn: JobExecutionId
+
+		changedProperty = IsHidden
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Status Display Name'
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: be6f139e-7496-4caa-aaa7-570a77124ad3
+		sourceLineageTag: JobExecutionStatusDisplayName
+		summarizeBy: none
+		sourceColumn: JobExecutionStatusDisplayName
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Job Type'
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 211d6b36-b353-4cc7-928f-f55dab107304
+		sourceLineageTag: JobType
+		summarizeBy: none
+		sourceColumn: JobType
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Scan Type'
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: ed9debd6-6bab-450e-9459-49c15e5f71bc
+		sourceLineageTag: ScanTypeDisplayName
+		summarizeBy: none
+		sourceColumn: ScanTypeDisplayName
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column JobCreationDatetime
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		sourceProviderType: datetime2
+		lineageTag: 69a7ed67-3503-4afa-b2d4-a4471326bc22
+		sourceLineageTag: JobCreationDatetime
+		summarizeBy: none
+		sourceColumn: JobCreationDatetime
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column ExecutionStartDatetime
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		sourceProviderType: datetime2
+		lineageTag: 554d97e4-bd25-4bf0-b034-1d838ba1da45
+		sourceLineageTag: ExecutionStartDatetime
+		summarizeBy: none
+		sourceColumn: ExecutionStartDatetime
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Execution End Date'
+		dataType: dateTime
+		formatString: Long Date
+		sourceProviderType: datetime2
+		lineageTag: ce839df4-85b6-415c-bba7-788c1043491a
+		sourceLineageTag: ExecutionEndDatetime
+		summarizeBy: none
+		sourceColumn: ExecutionEndDatetime
+
+		changedProperty = IsHidden
+
+		changedProperty = DataType
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition 'Job Execution' = entity
+		mode: directLake
+		source
+			entityName: DataQualityJobExecution
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

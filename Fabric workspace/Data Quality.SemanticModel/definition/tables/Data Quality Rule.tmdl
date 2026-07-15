@@ -1,0 +1,245 @@
+table 'Data Quality Rule'
+	lineageTag: b513165b-be02-4378-9072-aa359974037a
+	sourceLineageTag: [dbo].[DataQualityRule]
+
+	column RuleId
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 044781a5-dee6-4fd3-9f21-db6ef06d2d5b
+		sourceLineageTag: RuleId
+		summarizeBy: none
+		sourceColumn: RuleId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column SourceRuleId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: 040731bf-bf09-4b98-9d35-967394ff5937
+		sourceLineageTag: SourceRuleId
+		summarizeBy: none
+		sourceColumn: SourceRuleId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column BusinessDomainId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: 50bce3c6-ab92-4954-995b-af0e27de75ad
+		sourceLineageTag: BusinessDomainId
+		summarizeBy: none
+		sourceColumn: BusinessDomainId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataProductId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: dbecd905-21dc-4056-bf13-a3b89525f4d6
+		sourceLineageTag: DataProductId
+		summarizeBy: none
+		sourceColumn: DataProductId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column DataAssetId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: 30e46e11-f6cb-492d-8b36-4573ca2300df
+		sourceLineageTag: DataAssetId
+		summarizeBy: none
+		sourceColumn: DataAssetId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column RuleTypeId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: eb0e4215-c71c-47e6-afe8-15bc56f91a0b
+		sourceLineageTag: RuleTypeId
+		summarizeBy: none
+		sourceColumn: RuleTypeId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column RuleOriginDisplayName
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: 963de501-95b9-41c2-bc55-f5e55a93113f
+		sourceLineageTag: RuleOriginDisplayName
+		summarizeBy: none
+		sourceColumn: RuleOriginDisplayName
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column ' Target Object Type'
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: d0570ab6-a538-48a8-bc05-6c9bb0167981
+		sourceLineageTag: RuleTargetObjectType
+		summarizeBy: none
+		sourceColumn: RuleTargetObjectType
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column ' Name'
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 53e83e67-65bd-4883-a100-d1f9482c1811
+		sourceLineageTag: RuleDisplayName
+		isDefaultLabel
+		summarizeBy: none
+		sourceColumn: RuleDisplayName
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rule Description'
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: e97b0696-5345-486e-8f5d-de59790261c3
+		sourceLineageTag: RuleDescription
+		summarizeBy: none
+		sourceColumn: RuleDescription
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Status
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: a2bbee8e-aa96-4c2d-82ce-caf7d7d7128b
+		sourceLineageTag: Status
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: c046375d-be4c-43e5-8756-bb0ca8afd275
+		sourceLineageTag: AccountId
+		summarizeBy: none
+		sourceColumn: AccountId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedDatetime
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		sourceProviderType: datetime2
+		lineageTag: 1ba95760-1e67-4361-8efc-236003ee1a28
+		sourceLineageTag: CreatedDatetime
+		summarizeBy: none
+		sourceColumn: CreatedDatetime
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedByUserId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: 328a3849-e2c4-44e0-a02a-5ce04a0d24ef
+		sourceLineageTag: CreatedByUserId
+		summarizeBy: none
+		sourceColumn: CreatedByUserId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModifiedDateTime
+		dataType: dateTime
+		isHidden
+		formatString: General Date
+		sourceProviderType: datetime2
+		lineageTag: 0ea9c6c6-09a6-453c-955f-23508ce9becc
+		sourceLineageTag: ModifiedDateTime
+		summarizeBy: none
+		sourceColumn: ModifiedDateTime
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModifiedByUserId
+		dataType: string
+		isHidden
+		sourceProviderType: varchar(8000)
+		lineageTag: 6397bc89-920e-41be-8747-904891e16c2e
+		sourceLineageTag: ModifiedByUserId
+		summarizeBy: none
+		sourceColumn: ModifiedByUserId
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column EventProcessingTime
+		dataType: int64
+		isHidden
+		formatString: 0
+		sourceProviderType: bigint
+		lineageTag: 6acced16-3ad8-4354-a7ac-c27fe446710e
+		sourceLineageTag: EventProcessingTime
+		summarizeBy: none
+		sourceColumn: EventProcessingTime
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Operation Type'
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: 6e74236a-26d5-4976-80f3-e499ede5b46e
+		sourceLineageTag: OperationType
+		summarizeBy: none
+		sourceColumn: OperationType
+
+		changedProperty = Name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Data Quality Rule' = entity
+		mode: directLake
+		source
+			entityName: DataQualityRule
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

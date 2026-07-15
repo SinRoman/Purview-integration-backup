@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Data Quality Report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "941fdf9a-19c7-bc9c-4735-f4617d23b548"
+  }
+}

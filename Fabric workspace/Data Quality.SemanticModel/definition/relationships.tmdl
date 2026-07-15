@@ -1,0 +1,15 @@
+relationship 135fb3dc-8200-733c-1741-e218619dc5dc
+	relyOnReferentialIntegrity
+	fromColumn: DataQualityRuleColumnExecution.DataAssetId
+	toColumn: 'Data Asset'.'Data Asset Id'
+
+relationship dbb3e579-6010-8e5c-b3ec-18eb087408b0
+	relyOnReferentialIntegrity
+	fromColumn: DataQualityRuleColumnExecution.JobExecutionId
+	toColumn: 'Job Execution'.'Job Execution Id'
+
+relationship 12ec7904-ac1c-d58f-5cde-ef29e315862b
+	relyOnReferentialIntegrity
+	fromColumn: DataQualityRuleColumnExecution.RuleId
+	toColumn: 'Data Quality Rule'.RuleId
+

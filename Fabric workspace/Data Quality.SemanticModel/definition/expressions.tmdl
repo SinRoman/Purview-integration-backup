@@ -1,0 +1,11 @@
+expression DatabaseQuery =
+		let
+		    database = Sql.Database("E4G5BOI743DEBA23M4G54RYUOA-ISWKJWFMFTEEVIQ756LUSEBIRE.datawarehouse.fabric.microsoft.com", "672ce344-cb82-4885-848e-2ff287f39848")
+		in
+		    database
+	lineageTag: 1d5f56b6-adb9-4821-9920-fab16bd12953
+
+	annotation PBI_IncludeFutureArtifacts = False
+
+	annotation PBI_RemovedChildren = [{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[DataQualityAssetRuleExecution]"}},"objectType":"Table"}]
+
